@@ -1,0 +1,51 @@
+id,name,day,start,end,category,weight,greedy_accepted,dp_accepted
+0,CS-251 Lab (BSCS-13A),Mon,08:30,11:30,lab,10,True,True
+1,CS-212 Lab (BSCS-13B),Mon,08:30,11:30,lab,10,False,False
+2,Makeup lab CS-251,Mon,10:00,12:00,makeup,7,False,False
+3,CS-324 Lab (BSCS-12A),Mon,11:30,14:30,lab,10,True,True
+4,CS-220 Lab (BSCS-13C),Mon,11:30,14:30,lab,10,False,False
+5,FYP demo F-07,Mon,14:00,15:00,fyp,9,False,False
+6,FYP demo F-12,Mon,15:00,16:00,fyp,9,True,False
+7,CS-370 Lab (BSCS-11A),Mon,14:30,17:30,lab,10,False,True
+8,ACM workshop,Mon,17:30,19:30,society,4,False,True
+9,IEEE hands-on session,Mon,16:00,18:00,society,4,True,False
+10,CS-251 Lab (BSCS-13C),Tue,08:30,11:30,lab,10,False,False
+11,Makeup lab CS-212,Tue,09:30,11:00,makeup,7,True,True
+12,CS-324 Lab (BSCS-12B),Tue,11:30,14:30,lab,10,False,False
+13,FYP demo F-03,Tue,11:00,12:00,fyp,9,True,True
+14,FYP demo F-09,Tue,12:00,13:00,fyp,9,True,True
+15,CS-220 Lab (BSCS-13A),Tue,14:30,17:30,lab,10,False,False
+16,Makeup lab CS-324,Tue,14:00,16:00,makeup,7,False,True
+17,Robotics society event,Tue,17:30,19:00,society,4,True,True
+18,FYP demo F-15,Tue,16:00,17:00,fyp,9,True,True
+19,Coding contest practice,Tue,13:00,15:00,society,4,True,False
+20,CS-212 Lab (BSCS-13A),Wed,08:30,11:30,lab,10,False,False
+21,CS-370 Lab (BSCS-11B),Wed,08:30,11:30,lab,10,False,False
+22,FYP demo F-01,Wed,10:00,11:00,fyp,9,True,True
+23,Makeup lab CS-220,Wed,11:00,13:00,makeup,7,True,True
+24,CS-220 Lab (BSCS-13B),Wed,11:30,14:30,lab,10,False,False
+25,FYP demo F-05,Wed,14:30,15:30,fyp,9,True,True
+26,FYP demo F-11,Wed,15:30,16:30,fyp,9,True,True
+27,CS-324 Lab (BSCS-12C),Wed,14:30,17:30,lab,10,False,False
+28,Google DSC session,Wed,16:30,18:30,society,4,True,True
+29,Career fair resume clinic,Wed,13:00,14:00,society,4,True,True
+30,CS-251 Lab (BSCS-13B),Thu,08:30,11:30,lab,10,False,False
+31,CS-212 Lab (BSCS-13C),Thu,08:30,11:30,lab,10,False,False
+32,FYP demo F-02,Thu,09:30,10:30,fyp,9,True,True
+33,FYP demo F-08,Thu,10:30,11:30,fyp,9,True,True
+34,CS-324 Lab (BSCS-12A),Thu,11:30,14:30,lab,10,True,True
+35,Makeup lab CS-370,Thu,13:00,15:00,makeup,7,False,False
+36,CS-220 Lab (BSCS-13C),Thu,14:30,17:30,lab,10,False,True
+37,FYP demo F-14,Thu,14:00,15:00,fyp,9,False,False
+38,Debating society,Thu,17:30,19:30,society,4,True,True
+39,Linux install fest,Thu,15:00,17:00,society,4,True,False
+40,CS-251 Lab (BSCS-13A),Fri,08:30,11:30,lab,10,False,False
+41,FYP demo F-04,Fri,09:00,10:00,fyp,9,True,True
+42,FYP demo F-10,Fri,10:00,11:00,fyp,9,True,True
+43,Makeup lab CS-251,Fri,10:30,12:30,makeup,7,False,False
+44,CS-324 Lab (BSCS-12B),Fri,14:30,17:30,lab,10,False,False
+45,FYP demo F-06,Fri,14:30,15:30,fyp,9,True,True
+46,FYP demo F-13,Fri,15:30,16:30,fyp,9,True,True
+47,Hackathon kickoff,Fri,15:00,18:00,society,4,False,False
+48,CS-212 Lab (BSCS-13A),Fri,11:30,14:30,lab,10,False,True
+49,Photography society meetup,Fri,12:00,14:00,society,4,True,False

@@ -1,0 +1,5 @@
+python: 3.12.12 (main, Oct 14 2025, 21:24:50) [MSC v.1944 64 bit (AMD64)]
+platform: Windows-11-10.0.26300-SP0
+machine: AMD64
+processor: AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+cmd: src/experiments.py exhaustive --quick
