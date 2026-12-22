@@ -152,7 +152,7 @@ Correctness arguments and complexity analysis are given in the report (`report/`
 
 ## Results summary
 
-**Runtime and memory.** At n = 819,200 (uniform weights, median), greedy takes about 1.0–1.2 s and DP about 1.3–2.3 s. Peak memory is about 65–82 MB for both. Exhaustive search takes 0.41 s at n = 20 and roughly doubles with each added activity.
+**Runtime and memory.** At n = 819,200 (uniform weights, median), greedy takes about 1.0–1.2 s and DP about 1.3–2.3 s. Peak memory is about 65–82 MB for both. Exhaustive search takes 0.41 s at n = 20 (median over both families; 0.29 s for `random_long`, 0.66 s for `random_short`) and roughly doubles with each added activity.
 
 **Greedy gap.** The gap is the weighted value greedy loses compared with the DP optimum, as a mean over sizes and seeds:
 
